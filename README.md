@@ -15,6 +15,8 @@
 ![sample book](docs/images/sample-book.png)
 ![ring](docs/images/ring.png)
 
+**下载 / Download** — [Releases v1.0.1](https://github.com/tonymingyang-prog/definition-logic/releases/tag/v1.0.1)：1.0 雏形 24 页 · 44 原子图鉴 · 80 页验收册（PPTX）+ 网页版 HTML + 预览长图
+
 **网页版 / Web version** — 直接打开 examples/1.0-雏形.html（← → 翻页、F 全屏），原子图鉴 examples/44原子图鉴.html。
 
 一套**自建的 PPT 逻辑图体系**：把咨询级静态逻辑图 / 架构图拆成可参数化的图形原子，一套 JSON 同时产出**可编辑 PPTX**（原生形状）与**网页 SVG**。
